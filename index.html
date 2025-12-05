@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El-Gamal Cipher Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: '#0f172a', // Slate 900
+              surface: '#1e293b',    // Slate 800
+              primary: '#dc2626',    // Red 600
+              primaryHover: '#b91c1c', // Red 700
+              textMain: '#f1f5f9',   // Slate 100
+              textMuted: '#94a3b8',  // Slate 400
+              accent: '#ef4444',     // Red 500
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              mono: ['Fira Code', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0f172a;
+        color: #f1f5f9;
+        overflow: hidden; /* App-like feel */
+      }
+      /* Custom scrollbar for panels */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f172a; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #475569; 
+      }
+      
+      @media print {
+        body {
+          background-color: white;
+          color: black;
+          overflow: visible;
+        }
+        nav, .no-print {
+          display: none !important;
+        }
+        #root {
+          height: auto;
+          overflow: visible;
+        }
+        .page-break {
+          page-break-before: always;
+        }
+        .bg-surface, .bg-slate-900 {
+          background-color: white !important;
+          border: 1px solid #ddd;
+          color: black !important;
+        }
+        .text-slate-300, .text-slate-400, .text-slate-500 {
+          color: #333 !important;
+        }
+        .text-white {
+          color: black !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "three": "https://aistudiocdn.com/three@^0.181.2"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
